@@ -8,8 +8,8 @@ export const ROYAL_GORGE_ADDON = ROYAL_GORGE_PERSON * NIGHTS;
 export const MEAL_RATES = { adult: 147, child: 73.5 } as const;
 
 export const REG_FEES = {
-  family: { label: "Family", fee: 350 },
-  ya: { label: "Individual Registration", fee: 200 },
+  family: { label: "Family", fee: 400 },
+  ya: { label: "Individual Registration", fee: 250 },
   student: { label: "Campus Student", fee: 50 },
 } as const;
 
